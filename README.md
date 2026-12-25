@@ -3,28 +3,60 @@
 **Every story brings us closer.**  
 Team Tomohawk · Sarvam Year-End Hackathon · Track 06 — Call Family More
 
-Kadhai helps families turn a recorded story into a reason to call again. A grandchild can search in English, listen to the original Tamil recording and save a question for the next call.
+Paati bought her mother a blue saree with her first salary. What did her mother say when she saw it? That’s a question worth calling home for.
 
-## Why we chose this idea
+Kadhai will help families record stories in their own languages, search them across languages and hear the original voice behind each answer. When a story leaves a question open, save it for the next call.
 
-A call home can stall after “Have you eaten?” A detail from an earlier conversation gives both people a place to start. We want families to keep their stories in the voices of the people who lived them.
+**Current status** · The Node.js starter generates a Tamil follow-up question from a fictional story using Sarvam 105B. Offline tests pass with a mock. Live API verification, the screens below and the other integrations are pending.
 
-## The planned home screen
+[Run the starter](#try-the-starter) · [Build plan and demo](Kadhai-Plan.md) · [Feature roadmap](ROADMAP.md)
 
-- **Your next call** — Paati, Sunday at 6 PM. “What did your mother say when she saw the blue saree?” Tap Call Paati to open the dialler.
-- **The story behind it** — Play “My first salary” in Tamil or read its English translation.
-- **Ask about a memory** — Find a supporting clip or save an unanswered question for later.
-- **Home · Record · Stories** — Record with consent, review the transcript and revisit the family timeline.
+## Desktop concept · Your next call
 
-## Build status
+![Proposed Kadhai dashboard with a question for Paati, call button and the recording that inspired it](docs/desktop.png)
 
-The first Node.js experiment asks Sarvam 105B for a Tamil follow-up based on a fictional story. Offline tests use a mock. Live verification, the web interface and the remaining integrations are pending.
+The home screen pairs a question with the recording that inspired it. Replay the story, read a translation or open the phone dialler. Only a family member can mark a conversation complete.
 
-[Full build plan, daily milestones, Sarvam integrations and demo script](Kadhai-Plan.md)
+## Mobile concepts · From recording to the next conversation
 
-## Proposed stack
+![Three proposed mobile screens for recording a story, reading a translation and discovering missing chapters](docs/mobile.png)
 
-Next.js with TypeScript, Tailwind CSS and Framer Motion for the mobile interface. Next.js server routes keep API keys private. Supabase handles authentication, PostgreSQL and private audio storage. Vercel hosts the web app.
+These AI-generated design studies use fictional examples. The visual direction combines ivory backgrounds, burgundy controls, gold accents and large, readable type.
+
+## Three features we want to get right
+
+| Feature | What a family member can do |
+| --- | --- |
+| Original voice search | Ask “What colour was the saree?” in English and play the relevant part of Paati’s Tamil recording. |
+| Conversation continuity | Save an unanswered question, bring it to the next call and link the reply to the original story. |
+| Missing chapters | Explore topics with few stories and choose what to ask about next. Skip any subject without losing progress. |
+
+## Technology stack
+
+| Layer | Technology | Role |
+| --- | --- | --- |
+| Starter · available | Node.js 22+, native fetch, node:assert | Run the first Sarvam 105B experiment and offline checks |
+| Web app · planned | Next.js, React, TypeScript | Responsive screens and server routes for Sarvam requests |
+| Design · planned | Tailwind CSS, Framer Motion | Accessible controls, responsive layouts and reduced-motion support |
+| Recording · planned | MediaRecorder and HTML audio | Capture short clips with consent and seek to a matching sentence |
+| Identity and data · planned | Supabase Auth, PostgreSQL, row-level security | Restrict stories, questions and family relationships to authorised members |
+| Media · planned | Supabase Storage | Private recordings with short-lived playback links |
+| AI · planned | Sarvam speech, translation, reasoning and search APIs | [Nine product roles and rollout priorities](ROADMAP.md#sarvam-integration-plan) |
+| Deployment · planned | Vercel | Host the app and keep credentials in server-side environment variables |
+
+## How a memory becomes a question
+
+```mermaid
+flowchart TD
+    A["Record with consent"] --> B["Saaras timed transcript"]
+    B --> C["Family review"]
+    C --> D["Private story and translation"]
+    D --> E["Search relevant passages"]
+    E --> F{"Does a passage answer the question?"}
+    F -->|Yes| G["Play original clip"]
+    F -->|Unclear| H["Review possible matches"]
+    F -->|Missing| I["Suggest a question for the next call"]
+```
 
 ## Try the starter
 
