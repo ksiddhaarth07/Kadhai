@@ -17,11 +17,11 @@ Kadhai will help families record stories in their own languages, search them acr
 
 The home screen pairs a question with the recording that inspired it. Replay the story, read a translation or open the phone dialler. Only a family member can mark a conversation complete.
 
-## Mobile concepts · From recording to the next conversation
+## Mobile concept · Call Paati
 
-![Three proposed mobile screens for recording a story, reading a translation and discovering missing chapters](docs/mobile.png)
+<p align="center"><img width="390" src="docs/mobile.png" alt="Kadhai mobile home with an illustrated Paati, the next call question, story playback and memory search"></p>
 
-These AI-generated design studies use fictional examples. The visual direction combines ivory backgrounds, burgundy controls, gold accents and large, readable type.
+Both previews are AI-generated concepts using fictional stories. The indigo call button is the main action. The audio player sits just below it so you can replay the story before calling.
 
 ## Three features we want to get right
 
