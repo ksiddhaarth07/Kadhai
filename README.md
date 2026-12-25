@@ -13,13 +13,13 @@ Kadhai will help families record stories in their own languages, search them acr
 
 ## Desktop concept · Your next call
 
-![Proposed Kadhai dashboard with a question for Paati, call button and the recording that inspired it](docs/desktop.png)
+![Proposed Kadhai dashboard with a question for Paati, call button and the recording that inspired it](https://raw.githubusercontent.com/ksiddhaarth07/Kadhai/de42f58d4c5ff6cf54d05e53b260d68ebb645b86/docs/desktop.png)
 
 The home screen pairs a question with the recording that inspired it. Replay the story, read a translation or open the phone dialler. Only a family member can mark a conversation complete.
 
 ## Mobile concept · Call Paati
 
-<p align="center"><img width="390" src="docs/mobile.png" alt="Kadhai mobile home with an illustrated Paati, the next call question, story playback and memory search"></p>
+<p align="center"><img width="390" src="https://raw.githubusercontent.com/ksiddhaarth07/Kadhai/de42f58d4c5ff6cf54d05e53b260d68ebb645b86/docs/mobile.png" alt="Kadhai mobile home with an illustrated Paati, the next call question, story playback and memory search"></p>
 
 Both previews are AI-generated concepts using fictional stories. The indigo call button is the main action. The audio player sits just below it so you can replay the story before calling.
 
